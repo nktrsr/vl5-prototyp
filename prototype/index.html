@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Studentischer Prototyp: Räume der HTW Berlin für Projektarbeit reservieren.">
+  <title>Raumreservierung – Prototyp für die HTW Berlin</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt springen</a>
+
+  <header class="kopf">
+    <div class="kopf-inner">
+      <a class="marke" href="#/finden">
+        <span class="marke-htw">Raumreservierung <small>Prototyp</small></span>
+        <span class="marke-titel">Studentischer Prototyp für die HTW Berlin</span>
+      </a>
+      <div class="nutzer" id="nutzer"></div>
+    </div>
+    <nav id="nav" class="navband" aria-label="Hauptnavigation"></nav>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <div class="demo" id="demo" role="region" aria-label="Steuerung für die Vorführung"></div>
+  <footer class="fuss">
+    <div class="fuss-inner">
+      <p><strong>Studentischer Prototyp</strong> im Rahmen einer Lehrveranstaltung – kein offizielles Angebot der HTW Berlin.</p>
+      <p><strong>Projektteam:</strong> Nikita Reiser · Josefine Soujon · Lisette Holdack</p>
+      <p>Raumliste aus dem öffentlichen LSF der HTW Berlin (Stand 30.11.2026). Personen, Belegungen, Reservierungen und Berechtigungen sind Beispieldaten. Es werden keine Daten gespeichert oder übertragen.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="overlay"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
